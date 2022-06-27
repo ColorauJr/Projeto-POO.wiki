@@ -4,7 +4,7 @@ Aqui teremos a descrição das classes e métodos mais importantes, referentes �
 
 ## Diagrama de classes
 
-![Imagem do diagrama de classes](https://github.com/ColorauJr/Projeto-POO/blob/main/Diagrama.drawio.png)
+![Imagem do diagrama de classes](https://github.com/ColorauJr/Projeto-POO/blob/main/Diagrama.jpg)
 
 ## Classes
 ### Funcionario
